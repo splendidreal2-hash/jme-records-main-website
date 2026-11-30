@@ -10,22 +10,103 @@
 .shop-intro{color:#aaa;line-height:1.7;max-width:680px}.shop-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.shop-card{background:var(--panel);border:1px solid var(--line);overflow:hidden;display:flex;flex-direction:column}.shop-image{height:250px;background:#050505;display:flex;align-items:center;justify-content:center;padding:22px;position:relative}.shop-image img{width:100%;height:100%;object-fit:cover;object-position:center 28%;max-width:220px;border:1px solid #333}.shop-image .product-label{position:absolute;left:14px;bottom:12px;background:#080808d9;color:var(--gold);font-size:10px;letter-spacing:1.5px;padding:7px 9px;text-transform:uppercase}.shop-copy{padding:18px;display:flex;flex-direction:column;gap:10px;flex:1}.shop-copy h3{margin:0;font-size:17px}.shop-copy p{margin:0;color:#aaa;font-size:12px;line-height:1.6}.shop-price{font-weight:800;color:var(--gold);font-size:20px}.shop-copy label{font-size:11px;color:#bbb;text-transform:uppercase;letter-spacing:1px}.shop-copy select{background:#080808;color:#fff;border:1px solid #444;padding:11px;width:100%;font:inherit}.shop-copy .button{width:100%;text-align:center;margin-top:auto}.shop-note{font-size:11px;color:#999;line-height:1.6}.shop-stream{margin-top:22px;display:flex;gap:12px;flex-wrap:wrap}.shop-stream a{border:1px solid #444;padding:12px 16px;font-size:11px;text-transform:uppercase;letter-spacing:1px}.shop-stream a:hover{border-color:var(--gold);color:var(--gold)}
 @media(max-width:900px){.shop-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:720px){.nav{align-items:flex-start}.navlinks{gap:11px;flex-wrap:wrap;justify-content:flex-end;font-size:10px}.hero{grid-template-columns:1fr;padding:35px 0 45px;gap:25px;min-height:unset}.hero h1{font-size:clamp(43px,14vw,72px)}.portrait-frame{max-height:500px}.portrait-frame img{max-height:500px}.section{padding:48px 0}.section-head{display:block}.release,.about{grid-template-columns:1fr}.shop-grid{grid-template-columns:1fr}.cover{min-height:340px}.contact{display:block}.contact .button{margin-top:8px}.footer{align-items:flex-start}.brand{font-size:12px}.navlinks{max-width:60%}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* JME physical CD disc collection */
+.music-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.music-card{background:linear-gradient(155deg,#171717,#0d0d0d);border:1px solid #383027;overflow:hidden;min-width:0;text-align:center;padding:20px 18px 18px}
+.disc-stage{aspect-ratio:1/1;max-width:300px;width:100%;margin:0 auto 16px;display:grid;place-items:center;background:radial-gradient(circle,#27231c 0,#111 56%,#080808 72%)}
+.music-art{width:92%;aspect-ratio:1/1;border-radius:50%;position:relative;display:block;overflow:hidden;cursor:zoom-in;background:#171717;border:1px solid #777;box-shadow:0 10px 28px #000, inset 0 0 0 7px #ffffff12}
+.music-art:after{content:"";position:absolute;left:50%;top:50%;width:13%;aspect-ratio:1;border-radius:50%;transform:translate(-50%,-50%);background:radial-gradient(circle,#080808 0 36%,#b7a77d 39% 46%,#242424 49% 100%);border:1px solid #bba77a;box-shadow:0 0 0 1px #000}
+.music-art img{display:block;width:100%;height:100%;object-fit:cover;border-radius:50%;transition:transform .35s ease}
+.music-card:hover .music-art img{transform:scale(1.045)}
+.music-meta h3{font-size:16px;margin:0 0 6px;line-height:1.35}
+.music-meta p{font-size:11px;color:#999;margin:0 0 10px;letter-spacing:1px}
+.disc-price{font-size:19px;font-weight:900;color:var(--gold);margin:0 0 12px}
+.disc-buy{display:block;width:100%;border:1px solid var(--gold);background:var(--gold);color:#080808;padding:12px 10px;font-size:10px;font-weight:900;letter-spacing:1.3px;text-transform:uppercase;cursor:pointer}
+.disc-buy:disabled{opacity:.65;cursor:wait}
+.disc-status{font-size:11px;color:#c8b78f;min-height:16px;margin:9px 0 0;line-height:1.4}
+.gallery-note{color:#aaa;font-size:12px;line-height:1.7;max-width:760px;margin:0 0 24px}
+.legacy-box{margin-top:34px;padding:24px;background:#101010;border:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:20px}
+.legacy-box p{color:#aaa;font-size:12px;line-height:1.7;margin:8px 0 0}
+@media(max-width:900px){.music-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.music-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.music-card{padding:12px 9px}.music-meta h3{font-size:13px}.disc-stage{margin-bottom:11px}.disc-buy{font-size:9px;padding:11px 6px}.legacy-box{display:block}.legacy-box .button{margin-top:16px}}
+
+
+.artwork-viewer{position:fixed;inset:0;z-index:9999;background:rgba(0,0,0,.95);display:none;align-items:center;justify-content:center;padding:22px}
+.artwork-viewer.open{display:flex}
+.artwork-viewer img{max-width:min(92vw,900px);max-height:88vh;object-fit:contain}
+.artwork-viewer button{position:absolute;top:14px;right:16px;background:#111;color:#fff;border:1px solid var(--gold);font-size:28px;width:44px;height:44px;cursor:pointer}
+.music-art{cursor:zoom-in}
 </style>
 </head>
 <body>
-<header class="wrap nav"><a class="brand" href="#home">JME <span>ENTERTAINMENT</span></a><nav class="navlinks"><a href="#music">Music</a><a href="#shop">Shop</a><a href="#about">About</a><a href="#membership">Membership</a><a href="#contact">Bookings</a></nav></header>
+<header class="wrap nav"><a class="brand" href="#home">JME <span>ENTERTAINMENT</span></a><nav class="navlinks"><a href="#music">Music</a><a href="#discography">Discography</a><a href="#shop">Shop</a><a href="#about">About</a><a href="#membership">Membership</a><a href="#contact">Bookings</a></nav></header>
 <main>
-<section class="wrap hero" id="home"><div><div class="eyebrow">Artist • Music • Vision</div><h1>BAM<br>THARUDEONE<span style="color:var(--gold)">.</span></h1><div class="goldline"></div><p>Welcome to the world of Bam Tharudeone. Explore the music, discover the latest release, and stay connected for what comes next.</p><div class="buttons"><a class="button gold" href="#music">Explore the music</a><a class="button" href="#contact">Booking enquiries</a></div></div><div class="portrait-frame"><img src="artist-portrait.jpg" alt="Bam Tharudeone artist portrait"></div></section>
-<section class="section" id="music"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Latest release</div><h2>GOD GOT ME</h2></div><p>Music that speaks for itself.</p></div><div class="release"><div class="cover"><img src="god-got-me-photo.jpg" alt="Bam Tharudeone seated in a light outfit for the God Got Me release artwork"><div class="cover-title"><small>NEW MUSIC</small><strong>GOD<br>GOT ME</strong></div></div><div class="release-info"><div class="tag">Bam Tharudeone</div><h2>God Got Me</h2><p>Listen to the latest release and follow Bam’s journey. Streaming and video links can be added here once you provide the official links.</p><div class="buttons"><a class="button gold" href="#contact">Listen links coming soon</a></div></div></div></div></section>
-<section class="section" id="shop"><div class="wrap"><div class="section-head"><div><div class="eyebrow">JME official store</div><h2>Music & merch.</h2></div><p>Wear the music. Own the physical release.</p></div><p class="shop-intro">Shop the physical CD and Bam Tharudeone clothing collection. Clothing features Bam’s original artist portrait on the front. Select your fit and size, then send your order details to JME management.</p>
+<section class="wrap hero" id="home"><div><div class="eyebrow">Artist • Music • Vision</div><h1>BAM<br>THARUDEONE<span style="color:var(--gold)">.</span></h1><div class="goldline"></div><p>Welcome to the world of Bam Tharudeone. Explore the music, discover the latest release, and stay connected for what comes next.</p><div class="buttons"><a class="button gold" href="#music">Explore the music</a><a class="button" href="#contact">Booking enquiries</a></div></div><div class="portrait-frame"><img src="assets/artist-portrait.jpg" alt="Bam Tharudeone artist portrait"></div></section>
+<section class="section" id="music"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Latest release</div><h2>GOD GOT ME</h2></div><p>Music that speaks for itself.</p></div><div class="release"><div class="cover"><img src="assets/god-got-me-photo.jpg" alt="Bam Tharudeone seated in a light outfit for the God Got Me release artwork"><div class="cover-title"><small>NEW MUSIC</small><strong>GOD<br>GOT ME</strong></div></div><div class="release-info"><div class="tag">Bam Tharudeone</div><h2>God Got Me</h2><p>Listen to the latest release and follow Bam’s journey. Streaming and video links can be added here once you provide the official links.</p><div class="buttons"><a class="button gold" href="#contact">Listen links coming soon</a></div></div></div></div></section>
+
+<section class="section" id="discography"><div class="wrap">
+  <div class="section-head"><div><div class="eyebrow">The catalogue</div><h2>Music & releases.</h2></div><p>Official releases by Bam Tharudeone.</p></div>
+  <p class="gallery-note">Browse all nine releases as individual physical CD discs. Select a disc to enlarge its artwork, or buy that specific release below. Every CD is $200 USD.</p>
+  <div class="music-gallery">
+    <article class="music-card">
+      <div class="disc-stage"><a class="music-art" href="assets/god-got-me-photo.jpg" aria-label="Enlarge Bam ThaRudeOne (God Got Me) CD artwork"><img src="assets/god-got-me-photo.jpg" alt="Bam ThaRudeOne (God Got Me) original CD artwork"></a></div>
+      <div class="music-meta"><h3>Bam ThaRudeOne (God Got Me)</h3><p>2026 · PHYSICAL CD</p><div class="disc-price">$200 USD</div>
+      <button class="disc-buy" type="button" data-product="god-got-me-cd">Buy this CD · $200</button><p class="disc-status" aria-live="polite"></p></div>
+    </article>
+    <article class="music-card">
+      <div class="disc-stage"><a class="music-art" href="assets/crushed-my-soul.jpg" aria-label="Enlarge Crushed My Soul CD artwork"><img src="assets/crushed-my-soul.jpg" alt="Crushed My Soul original CD artwork"></a></div>
+      <div class="music-meta"><h3>Crushed My Soul</h3><p>2026 · PHYSICAL CD</p><div class="disc-price">$200 USD</div>
+      <button class="disc-buy" type="button" data-product="crushed-my-soul-cd">Buy this CD · $200</button><p class="disc-status" aria-live="polite"></p></div>
+    </article>
+    <article class="music-card">
+      <div class="disc-stage"><a class="music-art" href="assets/f-d-up.jpg" aria-label="Enlarge F****d Up CD artwork"><img src="assets/f-d-up.jpg" alt="F****d Up original CD artwork"></a></div>
+      <div class="music-meta"><h3>F****d Up</h3><p>2025 · PHYSICAL CD</p><div class="disc-price">$200 USD</div>
+      <button class="disc-buy" type="button" data-product="f-d-up-cd">Buy this CD · $200</button><p class="disc-status" aria-live="polite"></p></div>
+    </article>
+    <article class="music-card">
+      <div class="disc-stage"><a class="music-art" href="assets/poles.jpg" aria-label="Enlarge Poles CD artwork"><img src="assets/poles.jpg" alt="Poles original CD artwork"></a></div>
+      <div class="music-meta"><h3>Poles</h3><p>2025 · PHYSICAL CD</p><div class="disc-price">$200 USD</div>
+      <button class="disc-buy" type="button" data-product="poles-cd">Buy this CD · $200</button><p class="disc-status" aria-live="polite"></p></div>
+    </article>
+    <article class="music-card">
+      <div class="disc-stage"><a class="music-art" href="assets/vaycay.jpg" aria-label="Enlarge Vaycay CD artwork"><img src="assets/vaycay.jpg" alt="Vaycay original CD artwork"></a></div>
+      <div class="music-meta"><h3>Vaycay</h3><p>2024 · PHYSICAL CD</p><div class="disc-price">$200 USD</div>
+      <button class="disc-buy" type="button" data-product="vaycay-cd">Buy this CD · $200</button><p class="disc-status" aria-live="polite"></p></div>
+    </article>
+    <article class="music-card">
+      <div class="disc-stage"><a class="music-art" href="assets/mayor-london.jpg" aria-label="Enlarge Mayor London CD artwork"><img src="assets/mayor-london.jpg" alt="Mayor London original CD artwork"></a></div>
+      <div class="music-meta"><h3>Mayor London</h3><p>2020 · PHYSICAL CD</p><div class="disc-price">$200 USD</div>
+      <button class="disc-buy" type="button" data-product="mayor-london-cd">Buy this CD · $200</button><p class="disc-status" aria-live="polite"></p></div>
+    </article>
+    <article class="music-card">
+      <div class="disc-stage"><a class="music-art" href="assets/cry.jpg" aria-label="Enlarge Cry CD artwork"><img src="assets/cry.jpg" alt="Cry original CD artwork"></a></div>
+      <div class="music-meta"><h3>Cry</h3><p>2020 · PHYSICAL CD</p><div class="disc-price">$200 USD</div>
+      <button class="disc-buy" type="button" data-product="cry-cd">Buy this CD · $200</button><p class="disc-status" aria-live="polite"></p></div>
+    </article>
+    <article class="music-card">
+      <div class="disc-stage"><a class="music-art" href="assets/genie.jpg" aria-label="Enlarge Genie CD artwork"><img src="assets/genie.jpg" alt="Genie original CD artwork"></a></div>
+      <div class="music-meta"><h3>Genie</h3><p>2020 · PHYSICAL CD</p><div class="disc-price">$200 USD</div>
+      <button class="disc-buy" type="button" data-product="genie-cd">Buy this CD · $200</button><p class="disc-status" aria-live="polite"></p></div>
+    </article>
+    <article class="music-card">
+      <div class="disc-stage"><a class="music-art" href="assets/homicide.jpg" aria-label="Enlarge Homicide CD artwork"><img src="assets/homicide.jpg" alt="Homicide original CD artwork"></a></div>
+      <div class="music-meta"><h3>Homicide</h3><p>2020 · PHYSICAL CD</p><div class="disc-price">$200 USD</div>
+      <button class="disc-buy" type="button" data-product="homicide-cd">Buy this CD · $200</button><p class="disc-status" aria-live="polite"></p></div>
+    </article>
+  </div>
+  <div class="legacy-box"><div><div class="tag">Earlier catalogue</div><h3 style="margin:8px 0 0">ReverbNation releases</h3><p>Older tracks and projects, including Hella Rude and Struggle Tryna Bubble, will sit in this separate legacy collection once their original artwork is verified.</p></div><a class="button" href="https://www.reverbnation.com/BamThaRudeOnee" target="_blank" rel="noopener noreferrer">View artist profile</a></div>
+</div></section>
+<section class="section" id="shop"><div class="wrap"><div class="section-head"><div><div class="eyebrow">JME official store</div><h2>Music & merch.</h2></div><p>Wear the music. Own the physical release.</p></div>
+<p class="shop-intro">Shop Bam Tharudeone clothing below. Each of the nine physical music CDs has its own $200 Buy button in the Discography section above. Choose your preferred clothing colour and size; availability is confirmed by JME management.</p>
 <div class="shop-grid">
-<article class="shop-card"><div class="shop-image"><img src="god-got-me-photo.jpg" alt="GOD GOT ME physical CD artwork"><span class="product-label">Physical CD</span></div><div class="shop-copy"><h3>GOD GOT ME — CD</h3><p>Physical music CD. Shipping is arranged separately with JME management.</p><div class="shop-price">$300 USD</div><p class="shop-note">Shipping not included. Contact management to confirm availability, payment and delivery.</p><a class="button gold" href="https://shippinglogistics.netlify.app" target="_blank" rel="noopener noreferrer">Send order details</a></div></article>
-<article class="shop-card"><div class="shop-image"><img src="artist-portrait.jpg" alt="Original Bam Tharudeone portrait used for men's T-shirt print"><span class="product-label">Men's T-shirt · front print</span></div><div class="shop-copy"><h3>Men's T-shirt</h3><p>Black regular-fit T-shirt with Bam’s original portrait printed on the front.</p><div class="shop-price">$200 USD</div><label for="mens-tee-size">Choose size</label><select id="mens-tee-size"><option value="S">S</option><option value="M">M</option><option value="L">L</option><option value="XL">XL</option><option value="XXL">XXL</option></select><a class="button gold order-link" data-product="Men's T-shirt" data-size="mens-tee-size" href="https://shippinglogistics.netlify.app" target="_blank" rel="noopener noreferrer">Send order details</a></div></article>
-<article class="shop-card"><div class="shop-image"><img src="artist-portrait.jpg" alt="Original Bam Tharudeone portrait used for women's T-shirt print"><span class="product-label">Women's fitted T-shirt · front print</span></div><div class="shop-copy"><h3>Women's T-shirt</h3><p>Black fitted T-shirt with Bam’s original portrait printed on the front.</p><div class="shop-price">$200 USD</div><label for="womens-tee-size">Choose size</label><select id="womens-tee-size"><option value="S">S</option><option value="M">M</option><option value="L">L</option><option value="XL">XL</option><option value="XXL">XXL</option></select><a class="button gold order-link" data-product="Women's T-shirt" data-size="womens-tee-size" href="https://shippinglogistics.netlify.app" target="_blank" rel="noopener noreferrer">Send order details</a></div></article>
-<article class="shop-card"><div class="shop-image"><img src="artist-portrait.jpg" alt="Original Bam Tharudeone portrait used for men's hoodie print"><span class="product-label">Men's hoodie · front print</span></div><div class="shop-copy"><h3>Men's Hoodie</h3><p>Black relaxed-fit hoodie with Bam’s original portrait printed on the front.</p><div class="shop-price">$275 USD</div><label for="mens-hoodie-size">Choose size</label><select id="mens-hoodie-size"><option value="S">S</option><option value="M">M</option><option value="L">L</option><option value="XL">XL</option><option value="XXL">XXL</option></select><a class="button gold order-link" data-product="Men's Hoodie" data-size="mens-hoodie-size" href="https://shippinglogistics.netlify.app" target="_blank" rel="noopener noreferrer">Send order details</a></div></article>
-<article class="shop-card"><div class="shop-image"><img src="artist-portrait.jpg" alt="Original Bam Tharudeone portrait used for women's hoodie print"><span class="product-label">Women's hoodie · front print</span></div><div class="shop-copy"><h3>Women's Hoodie</h3><p>Black relaxed-fit hoodie, same style as the men's hoodie, with Bam’s original portrait printed on the front.</p><div class="shop-price">$275 USD</div><label for="womens-hoodie-size">Choose size</label><select id="womens-hoodie-size"><option value="S">S</option><option value="M">M</option><option value="L">L</option><option value="XL">XL</option><option value="XXL">XXL</option></select><a class="button gold order-link" data-product="Women's Hoodie" data-size="womens-hoodie-size" href="https://shippinglogistics.netlify.app" target="_blank" rel="noopener noreferrer">Send order details</a></div></article>
-</div><p class="shop-note" style="margin-top:18px">Order process: when the delivery form opens, enter the product name and selected size in the goods description. JME management will confirm stock, payment arrangements and shipping separately. This page does not yet take payment or verify payment.</p><div class="shop-stream"><a href="https://open.spotify.com/artist/5XUQjHuF4slseZRYwDnyGw?si=ifappWY_TciMnn1wd4b3bg&utm_source=copy-link" target="_blank" rel="noopener noreferrer">Listen on Spotify ↗</a></div></div></section>
-<section class="section" id="about"><div class="wrap about"><div><div class="eyebrow">Behind the sound</div><h2>Meet the artist.</h2><p>Bam Tharudeone is building his sound, identity, and connection with listeners. This space will feature his story, new music, visuals, and upcoming appearances.</p><p>Follow along for new releases and announcements.</p></div><div class="about-logo"><img src="jme-logo.jpg" alt="JME Entertainment Records logo"></div></div></section>
+<article class="shop-card"><div class="shop-image"><img src="assets/mens-tee.jpg" alt="Supplied Bam Tharudeone men’s T-shirt design"><span class="product-label">Men's T-shirt · front print</span></div><div class="shop-copy"><h3>Men's T-shirt</h3><p>Regular men's-fit T-shirt featuring the supplied Bam Tharudeone artwork. Choose a preferred colour; availability is confirmed by management.</p><div class="shop-price">$200 USD</div><label for="mens-tee-color">Choose colour</label><select id="mens-tee-color"><option>Black</option><option>White</option><option>Grey</option><option>Cream</option><option>Red</option><option>Navy Blue</option></select><label for="mens-tee-size">Choose size</label><select id="mens-tee-size"><option value="S">S</option><option value="M">M</option><option value="L">L</option><option value="XL">XL</option><option value="XXL">XXL</option></select></div></article>
+<article class="shop-card"><div class="shop-image"><img src="assets/womens-fitted-tee.jpg" alt="Supplied Bam Tharudeone women’s fitted T-shirt design"><span class="product-label">Women's fitted T-shirt · front print</span></div><div class="shop-copy"><h3>Women's T-shirt</h3><p>Women's fitted-cut T-shirt featuring the supplied Bam Tharudeone artwork. Choose a preferred colour; availability is confirmed by management.</p><div class="shop-price">$200 USD</div><label for="womens-tee-color">Choose colour</label><select id="womens-tee-color"><option>Black</option><option>White</option><option>Grey</option><option>Cream</option><option>Red</option><option>Navy Blue</option></select><label for="womens-tee-size">Choose size</label><select id="womens-tee-size"><option value="S">S</option><option value="M">M</option><option value="L">L</option><option value="XL">XL</option><option value="XXL">XXL</option></select></div></article>
+<article class="shop-card"><div class="shop-image"><img src="assets/unisex-hoodie.jpg" alt="Supplied Bam Tharudeone unisex hoodie design"><span class="product-label">Unisex hoodie · front print</span></div><div class="shop-copy"><h3>Unisex Hoodie</h3><p>Relaxed unisex hoodie featuring the supplied Bam Tharudeone artwork. Choose a preferred colour; availability is confirmed by management.</p><div class="shop-price">$275 USD</div><label for="unisex-hoodie-color">Choose colour</label><select id="unisex-hoodie-color"><option>Black</option><option>White</option><option>Grey</option><option>Cream</option><option>Red</option><option>Navy Blue</option></select><label for="unisex-hoodie-size">Choose size</label><select id="unisex-hoodie-size"><option value="S">S</option><option value="M">M</option><option value="L">L</option><option value="XL">XL</option><option value="XXL">XXL</option></select></div></article>
+</div>
+<p class="shop-note" style="margin-top:18px">Merchandise checkout is being prepared while JME activates its payment account. CD purchases are listed individually in the Discography section above. Shipping is separate and will be arranged after payment is confirmed. Do not treat a browser return page as proof of payment.</p>
+<div class="shop-stream"><a href="https://open.spotify.com/artist/5XUQjHuF4slseZRYwDnyGw?si=ifappWY_TciMnn1wd4b3bg&utm_source=copy-link" target="_blank" rel="noopener noreferrer">Listen on Spotify ↗</a></div></div></section>
+<section class="section" id="about"><div class="wrap about"><div><div class="eyebrow">Behind the sound</div><h2>Meet the artist.</h2><p>Bam Tharudeone is building his sound, identity, and connection with listeners. This space will feature his story, new music, visuals, and upcoming appearances.</p><p>Follow along for new releases and announcements.</p></div><div class="about-logo"><img src="assets/jme-logo.jpg" alt="JME Entertainment Records logo"></div></div></section>
 <section class="section" id="membership"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Join the community</div><h2>Official Membership</h2></div><p>Explore JME Entertainment Records membership options.</p></div>
 <div class="membership-contact"><div class="tag">Membership cards & details</div><h3>Explore membership options</h3><p>Visit our membership card page to view the available cards, membership options, and prices.</p><div class="buttons"><a class="button gold" href="https://membershipcardstore.netlify.app" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">↗</span> View Membership Cards & Prices</a></div></div></div></section>
 <section class="section" id="contact"><div class="wrap contact"><div><div class="eyebrow">JME Entertainment Records</div><h2>Bookings & enquiries</h2><p>For show bookings, collaborations, press, or management enquiries, contact JME Entertainment Records by email or text.</p></div><div class="buttons"><a class="button gold" href="mailto:jmeentertainmentrecords@gmail.com">Email management</a><a class="button" href="sms:+13476859394">Text management</a></div></div></section>
@@ -33,6 +114,51 @@
 <footer class="wrap footer"><span>© <span id="year"></span> BAM THARUDEONE</span><span>JME ENTERTAINMENT RECORDS</span></footer>
 <script>
 document.getElementById('year').textContent=new Date().getFullYear();
+
+(function(){
+ const viewer=document.getElementById('artwork-viewer');
+ const fullImage=document.getElementById('artwork-viewer-image');
+ function closeViewer(){viewer.classList.remove('open');fullImage.src='';}
+ document.querySelectorAll('.music-gallery .music-art').forEach(function(link){
+  link.addEventListener('click',function(event){
+   event.preventDefault();
+   const thumb=link.querySelector('img');
+   fullImage.src=link.getAttribute('href');
+   fullImage.alt=thumb ? thumb.alt : 'Release artwork';
+   viewer.classList.add('open');
+  });
+ });
+ document.getElementById('artwork-viewer-close').addEventListener('click',closeViewer);
+ viewer.addEventListener('click',function(event){if(event.target===viewer)closeViewer();});
+ document.addEventListener('keydown',function(event){if(event.key==='Escape')closeViewer();});
+})();
+
+document.querySelectorAll('.disc-buy').forEach(function(button){
+  button.addEventListener('click', async function(){
+    const card=button.closest('.music-card');
+    const status=card.querySelector('.disc-status');
+    button.disabled=true;
+    status.textContent='Opening secure checkout…';
+    try {
+      const response=await fetch('/.netlify/functions/create-merch-charge', {
+        method:'POST',
+        headers:{'Content-Type':'application/json'},
+        body:JSON.stringify({product_id:button.dataset.product, quantity:1})
+      });
+      const result=await response.json().catch(function(){return {};});
+      if(!response.ok || !result.checkout_url){
+        status.textContent=result.error || 'Checkout is not available yet. Please try again later.';
+        button.disabled=false;
+        return;
+      }
+      window.location.href=result.checkout_url;
+    } catch(error) {
+      status.textContent='Secure checkout is not available yet. Please try again later.';
+      button.disabled=false;
+    }
+  });
+});
+
 document.querySelectorAll('.order-link').forEach(function(link){
   link.addEventListener('click',function(){
     var size=document.getElementById(link.dataset.size).value;
@@ -41,6 +167,11 @@ document.querySelectorAll('.order-link').forEach(function(link){
   });
 });
 </script>
+
+<div class="artwork-viewer" id="artwork-viewer" role="dialog" aria-modal="true" aria-label="Enlarged release artwork">
+<button type="button" id="artwork-viewer-close" aria-label="Close">×</button>
+<img id="artwork-viewer-image" src="" alt="">
+</div>
 </body>
 <!-- Brevo Conversations -->
 <script>
